@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#1b64be"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f6f8"
+textColor = "#191919"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+baseFontSize = 15
+baseRadius = "0.6rem"
+borderColor = "#e7e7e7"
+showWidgetBorder = true
+metricValueFontSize = "1.75rem"
+metricValueFontWeight = 600
+headingFontWeights = [650, 600, 600, 600, 600, 600]
+dataframeHeaderBackgroundColor = "#f5f6f8"
+
+[client]
+toolbarMode = "minimal"
